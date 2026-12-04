@@ -265,7 +265,7 @@ button {
 .botao-primario svg,
 .botao-primario i[data-lucide] {
   color: #FFFFFF;
-  stroke: #FFFFFF;
+  stroke: #1A1A1A;
 }
 
 .botao-primario::before {
