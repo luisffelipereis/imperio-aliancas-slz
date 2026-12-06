@@ -88,13 +88,13 @@ button {
 /* Header e nav */
 
 .cabecalho {
-  position: sticky;
+ position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(250, 248, 243, 0.94);
+  background: rgba(250, 248, 243, 0.88);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(197, 160, 89, 0.18);
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.025);
   transition: var(--transicao);
 }
 
