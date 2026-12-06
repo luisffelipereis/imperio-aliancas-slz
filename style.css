@@ -630,9 +630,11 @@ button {
 }
 
 .categorias-rapidas {
-  padding: 28px 0 36px;
-  background: var(--bg-principal);
-  border-bottom: 1px solid var(--borda);
+  background-color: #FFFFFF; /* ou var(--cor-branco) */
+  border-top: 1px solid rgba(197, 160, 89, 0.18);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.18);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  padding: 28px 0;
 }
 
 .faixa-categorias {
@@ -892,10 +894,7 @@ button {
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 8px 26px rgba(13, 13, 13, 0.045);
-  transition:
-    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.32s ease,
-    box-shadow 0.32s ease;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease;
 }
 
 .card-produto:hover {
@@ -1080,3 +1079,5 @@ button {
   border-radius: 16px;
   color: var(--cor-texto);
 }
+
+/* section do banner */
